@@ -1,7 +1,7 @@
 import os
 import shutil
 
-source_folder = "/Users/nicholasnieminen/Desktop/TestSorterFile"
+source_folder = os.getcwd()
 
 file_types = {
      "pictures": [".jpg", ".jpeg", ".png", ".gif"],
@@ -10,6 +10,9 @@ file_types = {
     "music": [".mp3", ".wav"],
     "compromised": [".zip", ".rar"]
 }
+
+print(f"Organizing files in: {source_folder}")
+
 
 for filename in os.listdir(source_folder):
     file_path = os.path.join(source_folder, filename)
