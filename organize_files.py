@@ -1,10 +1,12 @@
+#!/usr/bin/env python3
+
 import os
 import shutil
 
 source_folder = os.getcwd()
 
 file_types = {
-     "pictures": [".jpg", ".jpeg", ".png", ".gif"],
+    "pictures": [".jpg", ".jpeg", ".png", ".gif"],
     "documents": [".pdf", ".docx", ".txt"],
     "videos": [".mp4", ".mov", ".avi"],
     "music": [".mp3", ".wav"],
